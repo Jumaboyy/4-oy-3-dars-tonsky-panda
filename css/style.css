@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.btns{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.btn{
+    margin-left: 20px;
+    background-color: aqua;
+    color: blue;
+    border: 1px solid red;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
+
+.img{
+    margin-top: 10px;
+}
+
+.imgrasm{
+
+    width: 350px;
+}
+
+.panda_kursor{
+    border: 1px solid red;
+}
+#kursorid {
+  position: fixed;   /* butun oynaga nisbatan */
+  pointer-events: none; /* sichqonchani to‘smasin */
+}
+
+
+.kursor{
+    width: 50px;
+    height: 50px;
+}
